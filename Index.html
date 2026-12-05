@@ -1,1 +1,2978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HI Computer Services — Holiday Island, AR | NW Arkansas &amp; SW Missouri Computer Repair, Security &amp; Tutoring</title>
+  <meta name="description" content="Dependable, affordable desktop and laptop repair, printer support, PC Matic &amp; Trend Micro cybersecurity, IDShield identity protection, and patient one-on-one Microsoft Office &amp; Windows 11 tutoring in Holiday Island, NW Arkansas &amp; SW Missouri since 2015." />
 
+  <style>
+    /* ==========================================================================
+       1. CSS Reset & Design Tokens (100% Self-Contained, Zero External CDN Risk)
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --navy-950: #081324;
+      --navy-900: #0f203a;
+      --navy-800: #173159;
+      --navy-700: #1f4277;
+
+      --teal-700: #0f766e;
+      --teal-600: #0d9488;
+      --teal-500: #14b8a6;
+      --teal-400: #2dd4bf;
+      --teal-100: #ccfbf1;
+      --teal-50:  #f0fdfa;
+
+      --emerald-600: #059669;
+      --emerald-500: #10b981;
+      --emerald-400: #34d399;
+      --emerald-950: #022c22;
+
+      --red-700: #b91c1c;
+      --red-600: #dc2626;
+      --red-500: #ef4444;
+      --red-100: #fee2e2;
+      --red-50:  #fef2f2;
+
+      --blue-700: #1d4ed8;
+      --blue-600: #2563eb;
+      --blue-100: #dbeafe;
+      --blue-50:  #eff6ff;
+
+      --amber-600: #d97706;
+      --amber-500: #f59e0b;
+      --amber-100: #fef3c7;
+
+      --slate-900: #0f172a;
+      --slate-800: #1e293b;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-400: #94a3b8;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --slate-50:  #f8fafc;
+      --white:     #ffffff;
+
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --radius-xl: 24px;
+      --radius-full: 9999px;
+
+      --shadow-sm: 0 1px 3px rgba(15, 32, 58, 0.06), 0 1px 2px rgba(15, 32, 58, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 32, 58, 0.08), 0 4px 10px -4px rgba(15, 32, 58, 0.05);
+      --shadow-lg: 0 20px 40px -12px rgba(8, 19, 36, 0.28);
+
+      --container-max: 1180px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--slate-800);
+      background-color: var(--slate-50);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* ==========================================================================
+       2. Layout Utilities & Buttons
+       ========================================================================== */
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 1.25rem;
+      padding-right: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding-left: 1.75rem;
+        padding-right: 1.75rem;
+      }
+    }
+
+    .section {
+      padding-top: 4.5rem;
+      padding-bottom: 4.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding-top: 6rem;
+        padding-bottom: 6rem;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-full);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background-color: var(--teal-50);
+      color: var(--teal-700);
+      border: 1px solid var(--teal-100);
+      margin-bottom: 0.9rem;
+    }
+
+    .section-header {
+      max-width: 740px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+      margin-bottom: 3.25rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.85rem;
+    }
+
+    .section-subtitle {
+      font-size: clamp(1rem, 1.4vw, 1.125rem);
+      color: var(--slate-600);
+      line-height: 1.65;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 0.85rem 1.45rem;
+      border-radius: var(--radius-md);
+      font-weight: 700;
+      font-size: 0.975rem;
+      line-height: 1.2;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, background-color 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-primary {
+      background-color: var(--teal-400);
+      color: var(--navy-950);
+      box-shadow: 0 8px 20px -6px rgba(45, 212, 191, 0.5);
+    }
+
+    .btn-primary:hover {
+      background-color: #5eead4;
+    }
+
+    .btn-teal {
+      background-color: var(--teal-600);
+      color: var(--white);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-teal:hover {
+      background-color: var(--teal-700);
+    }
+
+    .btn-outline-light {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-outline-light:hover {
+      background-color: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-emerald {
+      background-color: var(--emerald-400);
+      color: var(--navy-950);
+      box-shadow: 0 10px 24px -6px rgba(52, 211, 153, 0.45);
+    }
+
+    .btn-emerald:hover {
+      background-color: #6ee7b7;
+    }
+
+    .btn-red {
+      background-color: var(--red-600);
+      color: var(--white);
+      box-shadow: 0 10px 24px -6px rgba(220, 38, 38, 0.35);
+    }
+
+    .btn-red:hover {
+      background-color: var(--red-700);
+    }
+
+    .btn-blue {
+      background-color: var(--blue-700);
+      color: var(--white);
+      box-shadow: 0 10px 24px -6px rgba(29, 78, 216, 0.35);
+    }
+
+    .btn-blue:hover {
+      background-color: #1e40af;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+    }
+
+    /* ==========================================================================
+       3. Top Utility Bar & Sticky Header
+       ========================================================================== */
+    .utility-bar {
+      background-color: var(--navy-950);
+      color: var(--slate-300);
+      font-size: 0.82rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+      padding: 0.5rem 0;
+    }
+
+    .utility-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem 1.25rem;
+    }
+
+    .utility-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--teal-400);
+      flex-shrink: 0;
+    }
+
+    .utility-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem 1.5rem;
+    }
+
+    .utility-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--slate-200);
+      transition: color 0.15s ease;
+    }
+
+    .utility-link:hover {
+      color: var(--teal-400);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--slate-200);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 74px;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      flex-shrink: 0;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-md);
+      background-color: var(--navy-900);
+      color: var(--teal-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      display: block;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+    }
+
+    .brand-title span {
+      color: var(--teal-600);
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--slate-500);
+      margin-top: 2px;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 1.15rem;
+    }
+
+    @media (min-width: 1060px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
+
+    .nav-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--slate-700);
+      padding: 0.4rem 0.15rem;
+      transition: color 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover {
+      color: var(--navy-900);
+    }
+
+    .nav-link-pcmatic {
+      color: var(--emerald-600);
+      font-weight: 700;
+    }
+
+    .nav-link-pcmatic:hover {
+      color: #047857;
+    }
+
+    .nav-link-identity {
+      color: var(--blue-700);
+      font-weight: 700;
+    }
+
+    .nav-link-identity:hover {
+      color: #1e40af;
+    }
+
+    .mobile-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--slate-200);
+      background-color: var(--white);
+      color: var(--navy-900);
+      cursor: pointer;
+    }
+
+    @media (min-width: 1060px) {
+      .mobile-toggle {
+        display: none;
+      }
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--slate-200);
+      background-color: var(--white);
+      padding: 1rem 1.25rem 1.35rem;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-drawer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .mobile-drawer-link {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 0.85rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--slate-800);
+    }
+
+    .mobile-drawer-link:hover {
+      background-color: var(--slate-100);
+    }
+
+    .mobile-drawer-cta {
+      margin-top: 0.75rem;
+      width: 100%;
+    }
+
+    /* ==========================================================================
+       4. Hero Section
+       ========================================================================== */
+    .hero {
+      background-color: var(--navy-900);
+      background-image:
+        radial-gradient(circle at 88% 12%, rgba(20, 184, 166, 0.16), transparent 42%),
+        radial-gradient(circle at 12% 90%, rgba(245, 158, 11, 0.10), transparent 40%),
+        radial-gradient(rgba(45, 212, 191, 0.11) 1px, transparent 1px);
+      background-size: auto, auto, 26px 26px;
+      color: var(--white);
+      padding-top: 4rem;
+      padding-bottom: 4.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding-top: 5.25rem;
+        padding-bottom: 5.75rem;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.25fr 0.95fr;
+        gap: 3.25rem;
+      }
+    }
+
+    .hero-location {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.95rem;
+      border-radius: var(--radius-full);
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: var(--teal-400);
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 4.1vw, 3.15rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: var(--white);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-title .highlight {
+      color: var(--teal-400);
+    }
+
+    .hero-copy {
+      font-size: clamp(1.02rem, 1.45vw, 1.15rem);
+      color: var(--slate-300);
+      line-height: 1.7;
+      margin-bottom: 1.85rem;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .hero-actions .btn {
+      width: 100%;
+    }
+
+    @media (min-width: 520px) {
+      .hero-actions .btn {
+        width: auto;
+      }
+    }
+
+    .hero-trust {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.88rem;
+      color: var(--slate-300);
+    }
+
+    @media (min-width: 600px) {
+      .hero-trust {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .trust-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-sm);
+      background-color: rgba(45, 212, 191, 0.16);
+      color: var(--teal-400);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.78rem;
+      flex-shrink: 0;
+    }
+
+    .hero-panel {
+      background-color: var(--navy-950);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-xl);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 1rem;
+    }
+
+    .hero-panel-kicker {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal-400);
+      font-weight: 700;
+    }
+
+    .hero-panel-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-top: 0.2rem;
+    }
+
+    .hero-panel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .hero-panel-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-panel-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .panel-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-sm);
+      background-color: rgba(20, 184, 166, 0.16);
+      color: var(--teal-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .panel-icon.emerald {
+      background-color: rgba(16, 185, 129, 0.18);
+      color: var(--emerald-400);
+    }
+
+    .panel-icon.blue {
+      background-color: rgba(59, 130, 246, 0.18);
+      color: #60a5fa;
+    }
+
+    .panel-item-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--white);
+    }
+
+    .panel-item-desc {
+      font-size: 0.83rem;
+      color: var(--slate-300);
+      margin-top: 0.15rem;
+    }
+
+    .hero-panel-foot {
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.84rem;
+      color: var(--slate-300);
+    }
+
+    /* ==========================================================================
+       5. Core Services Section (Strict 2x2 Desktop Grid, 1-Column Mobile)
+       ========================================================================== */
+    .services-section {
+      background-color: var(--slate-50);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.75rem;
+      }
+    }
+
+    .service-card {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 1.85rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .service-card:hover {
+      border-color: var(--teal-500);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .service-card.featured {
+      border: 2px solid var(--teal-600);
+    }
+
+    .service-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-md);
+      background-color: var(--navy-900);
+      color: var(--teal-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .service-icon.teal {
+      background-color: var(--teal-600);
+      color: var(--white);
+    }
+
+    .service-tag {
+      padding: 0.3rem 0.75rem;
+      border-radius: var(--radius-full);
+      font-size: 0.75rem;
+      font-weight: 700;
+      background-color: var(--slate-100);
+      color: var(--slate-700);
+    }
+
+    .service-tag.amber {
+      background-color: var(--amber-100);
+      color: #92400e;
+    }
+
+    .service-tag.teal {
+      background-color: var(--teal-50);
+      color: var(--teal-700);
+    }
+
+    .service-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      margin-bottom: 0.6rem;
+    }
+
+    .service-desc {
+      font-size: 0.95rem;
+      color: var(--slate-600);
+      margin-bottom: 1.25rem;
+    }
+
+    .service-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .service-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.925rem;
+      color: var(--slate-700);
+    }
+
+    .check-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background-color: var(--teal-50);
+      color: var(--teal-600);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      font-weight: 700;
+      font-size: 0.75rem;
+    }
+
+    .exclusion-note {
+      font-size: 0.82rem;
+      color: var(--slate-500);
+      background-color: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      padding: 0.55rem 0.75rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .software-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .pill {
+      padding: 0.3rem 0.65rem;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      background-color: var(--slate-100);
+      color: var(--slate-800);
+      border: 1px solid var(--slate-200);
+    }
+
+    .pill.primary {
+      background-color: var(--teal-50);
+      color: var(--teal-700);
+      border-color: var(--teal-100);
+    }
+
+    .card-call-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border-radius: var(--radius-md);
+      background-color: var(--slate-100);
+      color: var(--navy-900);
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .card-call-link:hover {
+      background-color: var(--teal-50);
+      color: var(--teal-700);
+    }
+
+    .card-call-link.solid {
+      background-color: var(--teal-600);
+      color: var(--white);
+    }
+
+    .card-call-link.solid:hover {
+      background-color: var(--teal-700);
+      color: var(--white);
+    }
+
+    /* ==========================================================================
+       6. PC Matic Security Subscriptions Showcase (#pcmatic)
+       ========================================================================== */
+    .pcmatic-section {
+      background-color: var(--navy-950);
+      background-image:
+        radial-gradient(circle at 92% 8%, rgba(16, 185, 129, 0.14), transparent 45%),
+        radial-gradient(circle at 8% 92%, rgba(20, 184, 166, 0.12), transparent 45%);
+      color: var(--white);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .pcmatic-header {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    @media (min-width: 920px) {
+      .pcmatic-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    .pcmatic-header-copy {
+      max-width: 720px;
+    }
+
+    .pcmatic-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1rem;
+    }
+
+    .badge-usa {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.38rem 0.85rem;
+      border-radius: var(--radius-full);
+      background-color: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: var(--emerald-400);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .badge-local {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.38rem 0.85rem;
+      border-radius: var(--radius-full);
+      background-color: rgba(45, 212, 191, 0.12);
+      border: 1px solid rgba(45, 212, 191, 0.28);
+      color: var(--teal-400);
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .pcmatic-title {
+      font-size: clamp(1.75rem, 3.4vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      margin-bottom: 0.9rem;
+    }
+
+    .pcmatic-title span {
+      color: var(--emerald-400);
+    }
+
+    .pcmatic-lead {
+      font-size: 1.05rem;
+      color: var(--slate-300);
+      line-height: 1.68;
+    }
+
+    .pcmatic-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (min-width: 680px) {
+      .pcmatic-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .pcmatic-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+      }
+    }
+
+    .pcmatic-card {
+      background-color: rgba(15, 32, 58, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-lg);
+      padding: 1.6rem;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .pcmatic-card:hover {
+      border-color: rgba(52, 211, 153, 0.45);
+      transform: translateY(-2px);
+    }
+
+    .pcmatic-card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-md);
+      background-color: rgba(16, 185, 129, 0.16);
+      color: var(--emerald-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .pcmatic-card-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+
+    .pcmatic-card-desc {
+      font-size: 0.92rem;
+      color: var(--slate-300);
+      line-height: 1.6;
+    }
+
+    .pcmatic-card-desc strong {
+      color: var(--emerald-400);
+      font-weight: 600;
+    }
+
+    .pcmatic-setup-banner {
+      background: linear-gradient(135deg, rgba(2, 44, 34, 0.92), rgba(15, 32, 58, 0.95));
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      border-radius: var(--radius-xl);
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 880px) {
+      .pcmatic-setup-banner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 2rem 2.25rem;
+      }
+    }
+
+    .setup-banner-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      max-width: 720px;
+    }
+
+    .setup-banner-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-md);
+      background-color: rgba(52, 211, 153, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: var(--emerald-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .setup-banner-kicker {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--emerald-400);
+      margin-bottom: 0.25rem;
+    }
+
+    .setup-banner-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 0.45rem;
+    }
+
+    .setup-banner-text {
+      font-size: 0.95rem;
+      color: var(--slate-300);
+      line-height: 1.62;
+    }
+
+    .setup-banner-cta {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.5rem;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 880px) {
+      .setup-banner-cta {
+        align-items: flex-end;
+      }
+    }
+
+    .setup-phone-note {
+      font-size: 0.85rem;
+      color: var(--emerald-400);
+      text-align: center;
+    }
+
+    /* ==========================================================================
+       6B. Identity Protection Showcase (#identity — IDShield + Included Trend Micro)
+       ========================================================================== */
+    .identity-section {
+      background-color: var(--white);
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(29, 78, 216, 0.05), transparent 45%),
+        radial-gradient(circle at 88% 85%, rgba(220, 38, 38, 0.04), transparent 45%);
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .identity-header {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    @media (min-width: 920px) {
+      .identity-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    .identity-header-copy {
+      max-width: 740px;
+    }
+
+    .identity-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1rem;
+    }
+
+    .badge-idshield {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.38rem 0.85rem;
+      border-radius: var(--radius-full);
+      background-color: var(--blue-50);
+      border: 1px solid var(--blue-100);
+      color: var(--blue-700);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .badge-trend-included {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.38rem 0.85rem;
+      border-radius: var(--radius-full);
+      background-color: var(--red-50);
+      border: 1px solid var(--red-100);
+      color: var(--red-700);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .badge-associate {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.38rem 0.85rem;
+      border-radius: var(--radius-full);
+      background-color: var(--slate-100);
+      border: 1px solid var(--slate-200);
+      color: var(--slate-700);
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .identity-title {
+      font-size: clamp(1.75rem, 3.4vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      color: var(--navy-900);
+      margin-bottom: 0.9rem;
+    }
+
+    .identity-title span {
+      color: var(--blue-700);
+    }
+
+    .identity-lead {
+      font-size: 1.05rem;
+      color: var(--slate-600);
+      line-height: 1.68;
+    }
+
+    .identity-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      margin-bottom: 2.25rem;
+    }
+
+    @media (min-width: 680px) {
+      .identity-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .identity-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+      }
+    }
+
+    .identity-card {
+      background-color: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 1.6rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .identity-card:hover {
+      border-color: #93c5fd;
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .identity-card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-md);
+      background-color: var(--blue-50);
+      color: var(--blue-700);
+      border: 1px solid var(--blue-100);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .identity-card-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 0.5rem;
+    }
+
+    .identity-card-desc {
+      font-size: 0.92rem;
+      color: var(--slate-600);
+      line-height: 1.62;
+    }
+
+    .identity-card-desc strong {
+      color: var(--navy-900);
+      font-weight: 600;
+    }
+
+    /* Included Trend Micro Maximum Security Box Inside IDShield */
+    .included-trend-box {
+      background: linear-gradient(180deg, #fffafa 0%, #f8fafc 100%);
+      border: 1.5px solid #fecaca;
+      border-radius: var(--radius-xl);
+      padding: 1.75rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 768px) {
+      .included-trend-box {
+        padding: 2.25rem;
+      }
+    }
+
+    .included-trend-head {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.35rem;
+      border-bottom: 1px solid #fee2e2;
+    }
+
+    .included-trend-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      align-self: flex-start;
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-full);
+      background-color: var(--red-600);
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .included-trend-title {
+      font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.25;
+    }
+
+    .included-trend-title span {
+      color: var(--red-600);
+    }
+
+    .included-trend-sub {
+      font-size: 0.98rem;
+      color: var(--slate-600);
+      max-width: 820px;
+      line-height: 1.65;
+    }
+
+    .included-trend-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+    }
+
+    @media (min-width: 680px) {
+      .included-trend-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .included-trend-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.25rem;
+      }
+    }
+
+    .trend-subcard {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+    }
+
+    .trend-subcard.featured-benefit {
+      border-color: #fca5a5;
+      background-color: #ffffff;
+    }
+
+    .trend-subcard-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .trend-subcard-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-sm);
+      background-color: var(--red-50);
+      color: var(--red-600);
+      border: 1px solid var(--red-100);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .trend-subcard-pill {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.22rem 0.55rem;
+      border-radius: var(--radius-full);
+      background-color: var(--red-50);
+      color: var(--red-700);
+      border: 1px solid var(--red-100);
+    }
+
+    .trend-subcard-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 0.4rem;
+    }
+
+    .trend-subcard-desc {
+      font-size: 0.89rem;
+      color: var(--slate-600);
+      line-height: 1.58;
+    }
+
+    .trend-subcard-desc strong {
+      color: var(--navy-900);
+      font-weight: 600;
+    }
+
+    .identity-cta-banner {
+      background: linear-gradient(135deg, #0f203a, #173159);
+      border: 1px solid rgba(147, 197, 253, 0.35);
+      border-radius: var(--radius-xl);
+      padding: 1.75rem;
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    @media (min-width: 880px) {
+      .identity-cta-banner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 2rem 2.25rem;
+      }
+    }
+
+    .identity-banner-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      max-width: 710px;
+    }
+
+    .identity-banner-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-md);
+      background-color: rgba(59, 130, 246, 0.2);
+      border: 1px solid rgba(147, 197, 253, 0.4);
+      color: #93c5fd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .identity-banner-kicker {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #93c5fd;
+      margin-bottom: 0.25rem;
+    }
+
+    .identity-banner-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 0.45rem;
+    }
+
+    .identity-banner-text {
+      font-size: 0.95rem;
+      color: var(--slate-200);
+      line-height: 1.62;
+    }
+
+    .identity-banner-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.6rem;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 880px) {
+      .identity-banner-actions {
+        align-items: flex-end;
+      }
+    }
+
+    .identity-call-sub {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      text-align: center;
+    }
+
+    .identity-call-sub a {
+      color: var(--teal-400);
+      font-weight: 700;
+    }
+
+    /* ==========================================================================
+       7. Our Story Section (#story)
+       ========================================================================== */
+    .story-section {
+      background-color: var(--slate-50);
+      background-image: radial-gradient(rgba(15, 32, 58, 0.07) 1px, transparent 1px);
+      background-size: 24px 24px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .story-grid {
+        grid-template-columns: 1.05fr 1fr;
+        gap: 3.5rem;
+      }
+    }
+
+    .story-title {
+      font-size: clamp(1.7rem, 3.1vw, 2.35rem);
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.15rem;
+    }
+
+    .story-paragraph {
+      font-size: 1.02rem;
+      color: var(--slate-600);
+      line-height: 1.72;
+      margin-bottom: 1.1rem;
+    }
+
+    .story-paragraph strong {
+      color: var(--navy-900);
+      font-weight: 700;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+    }
+
+    @media (min-width: 560px) {
+      .pillars-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .pillar-card {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 1.45rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pillar-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-md);
+      background-color: var(--teal-50);
+      color: var(--teal-700);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .pillar-badge.amber {
+      background-color: var(--amber-100);
+      color: #92400e;
+    }
+
+    .pillar-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 0.4rem;
+    }
+
+    .pillar-desc {
+      font-size: 0.9rem;
+      color: var(--slate-600);
+      line-height: 1.58;
+    }
+
+    /* ==========================================================================
+       8. Contact / Call-Only Section (#contact — Zero Fillable Forms)
+       ========================================================================== */
+    .contact-section {
+      background-color: var(--white);
+    }
+
+    .contact-card {
+      background-color: var(--navy-900);
+      background-image: radial-gradient(circle at 90% 15%, rgba(20, 184, 166, 0.16), transparent 45%);
+      color: var(--white);
+      border-radius: var(--radius-xl);
+      padding: 2rem;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    @media (min-width: 768px) {
+      .contact-card {
+        padding: 3rem;
+      }
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    @media (min-width: 920px) {
+      .contact-grid {
+        grid-template-columns: 1.2fr 0.95fr;
+        gap: 3rem;
+      }
+    }
+
+    .contact-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-full);
+      background-color: rgba(45, 212, 191, 0.15);
+      border: 1px solid rgba(45, 212, 191, 0.3);
+      color: var(--teal-400);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+    }
+
+    .contact-heading {
+      font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--white);
+      margin-bottom: 0.85rem;
+    }
+
+    .contact-text {
+      font-size: 1rem;
+      color: var(--slate-300);
+      line-height: 1.65;
+      margin-bottom: 1.5rem;
+    }
+
+    .call-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      margin-bottom: 1.85rem;
+    }
+
+    .call-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.93rem;
+      color: var(--slate-200);
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: var(--teal-500);
+      color: var(--navy-950);
+      font-weight: 800;
+      font-size: 0.78rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .big-call-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      padding: 1rem 1.75rem;
+      border-radius: var(--radius-md);
+      background-color: var(--teal-400);
+      color: var(--navy-950);
+      font-family: var(--font-mono);
+      font-size: 1.2rem;
+      font-weight: 800;
+      box-shadow: 0 12px 26px -6px rgba(45, 212, 191, 0.5);
+      transition: background-color 0.15s ease, transform 0.15s ease;
+      width: 100%;
+    }
+
+    @media (min-width: 520px) {
+      .big-call-btn {
+        width: auto;
+      }
+    }
+
+    .big-call-btn:hover {
+      background-color: #5eead4;
+      transform: translateY(-1px);
+    }
+
+    .contact-details-box {
+      background-color: var(--navy-950);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-lg);
+      padding: 1.65rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.35rem;
+    }
+
+    .detail-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.9rem;
+    }
+
+    .detail-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-md);
+      background-color: rgba(45, 212, 191, 0.14);
+      color: var(--teal-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .detail-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--slate-400);
+      margin-bottom: 0.2rem;
+    }
+
+    .detail-value {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1.5;
+    }
+
+    .detail-link {
+      color: var(--teal-400);
+      font-weight: 700;
+      transition: color 0.15s ease;
+      word-break: break-word;
+    }
+
+    .detail-link:hover {
+      color: #5eead4;
+    }
+
+    /* ==========================================================================
+       9. High-Contrast Footer
+       ========================================================================== */
+    .site-footer {
+      background-color: #0f172a;
+      color: #f1f5f9;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 2.75rem 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 860px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-brand {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 0.35rem;
+    }
+
+    .footer-brand span {
+      color: #2dd4bf;
+      font-weight: 600;
+    }
+
+    .footer-meta {
+      font-size: 0.92rem;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    .footer-meta a {
+      color: #ffffff;
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: rgba(45, 212, 191, 0.55);
+      text-underline-offset: 3px;
+      transition: color 0.15s ease, text-decoration-color 0.15s ease;
+    }
+
+    .footer-meta a:hover {
+      color: #2dd4bf;
+      text-decoration-color: #2dd4bf;
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem 1.35rem;
+      font-size: 0.92rem;
+    }
+
+    .footer-nav a {
+      color: #f1f5f9;
+      font-weight: 600;
+      transition: color 0.15s ease;
+    }
+
+    .footer-nav a:hover {
+      color: #2dd4bf;
+    }
+
+    .footer-nav a.pcmatic-footer-link:hover {
+      color: #34d399;
+    }
+
+    .footer-copyright {
+      color: #cbd5e1;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Quick-Contact Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Serving Holiday Island, NW Arkansas &amp; SW Missouri since <strong style="color:#fff;">2015</strong></span>
+      </div>
+      <div class="utility-links">
+        <a href="tel:4792445692" class="utility-link mono">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>(479) 244-5692</span>
+        </a>
+        <a href="mailto:info@hicomphelp.com" class="utility-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          <span>info@hicomphelp.com</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+            <path d="M8 21h8M12 17v4"/>
+            <path d="M9.5 10h5M12 7.5v5" stroke="#fbbf24"/>
+          </svg>
+        </div>
+        <div>
+          <span class="brand-title">HI Computer <span>Services</span></span>
+          <span class="brand-sub">Holiday Island &bull; NW Arkansas &amp; SW Missouri</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#pcmatic" class="nav-link nav-link-pcmatic">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+          <span>PC Matic</span>
+        </a>
+        <a href="#identity" class="nav-link nav-link-identity">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="16" rx="2"/>
+            <circle cx="9" cy="10" r="2"/>
+            <path d="M15 8h2M15 12h2M7 16h10"/>
+          </svg>
+          <span>Identity Protection</span>
+        </a>
+        <a href="#story" class="nav-link">Our Story</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="tel:4792445692" class="btn btn-teal mono" style="padding: 0.65rem 1rem; font-size: 0.85rem;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>Call (479) 244-5692</span>
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button type="button" id="mobile-toggle" class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg id="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <svg id="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:none;" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-drawer-list">
+        <a href="#services" class="mobile-drawer-link">Services</a>
+        <a href="#pcmatic" class="mobile-drawer-link" style="color:#059669;">PC Matic Security</a>
+        <a href="#identity" class="mobile-drawer-link" style="color:#1d4ed8;">Identity Protection (Includes Trend Micro)</a>
+        <a href="#story" class="mobile-drawer-link">Our Story</a>
+        <a href="#contact" class="mobile-drawer-link">Contact</a>
+        <a href="tel:4792445692" class="btn btn-teal mono mobile-drawer-cta">Call (479) 244-5692</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         Hero Section
+         ====================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-location">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Holiday Island, Arkansas &bull; Serving NW Arkansas &amp; SW Missouri</span>
+          </div>
+
+          <h1 class="hero-title">
+            Dependable Computer Repair, Security &amp; <span class="highlight">Patient Tutoring</span>
+          </h1>
+
+          <p class="hero-copy">
+            From dependable hardware and laptop repairs to 100% American-made PC Matic cybersecurity and patient one-on-one help with Microsoft Office and Windows 11 — HI Computer Services makes technology stress-free in Holiday Island, NW Arkansas, and SW Missouri.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <span>Book / Get In Touch</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="tel:4792445692" class="btn btn-outline-light mono">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2dd4bf" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Call (479) 244-5692</span>
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-badge mono">15</span>
+              <span>Serving NWA &amp; SWMO since 2015</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-badge" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </span>
+              <span>Clear upfront updates</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-badge" style="background:rgba(245,158,11,0.18); color:#fbbf24;" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </span>
+              <span>Satisfaction commitment</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Quick-Overview Panel -->
+        <aside class="hero-panel" aria-label="Services Summary">
+          <div class="hero-panel-head">
+            <div>
+              <div class="hero-panel-kicker mono">Local Tech Desk</div>
+              <h2 class="hero-panel-title">Complete Repair &amp; Protection</h2>
+            </div>
+            <svg width="36" height="36" viewBox="0 0 48 48" fill="none" stroke="#2dd4bf" stroke-width="1.8" aria-hidden="true">
+              <rect x="8" y="8" width="32" height="32" rx="6"/>
+              <circle cx="24" cy="24" r="6" stroke="#fbbf24"/>
+              <path stroke-linecap="round" d="M24 2v6M24 40v6M2 24h6M40 24h6"/>
+            </svg>
+          </div>
+
+          <div class="hero-panel-list">
+            <div class="hero-panel-item">
+              <div class="panel-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"/>
+                  <rect x="9" y="9" width="6" height="6"/>
+                </svg>
+              </div>
+              <div>
+                <div class="panel-item-title">Desktop, Laptop &amp; Printer Support</div>
+                <div class="panel-item-desc">Diagnostics, SSD/RAM upgrades, OS &amp; password recovery, and printer setup.</div>
+              </div>
+            </div>
+
+            <div class="hero-panel-item">
+              <div class="panel-icon emerald" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <div>
+                <div class="panel-item-title">PC Matic Security Subscriptions</div>
+                <div class="panel-item-desc">100% American-made allowlist defense, automated tune-ups &amp; local setup.</div>
+              </div>
+            </div>
+
+            <div class="hero-panel-item">
+              <div class="panel-icon blue" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <circle cx="9" cy="10" r="2"/>
+                  <path d="M15 8h2M15 12h2M7 16h10"/>
+                </svg>
+              </div>
+              <div>
+                <div class="panel-item-title">IDShield Identity Protection + Trend Micro</div>
+                <div class="panel-item-desc">24/7 credit &amp; dark web monitoring, restoration, plus included Trend Micro Maximum Security (Password Manager, VPN &amp; Pay Guard).</div>
+              </div>
+            </div>
+
+            <div class="hero-panel-item">
+              <div class="panel-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <div>
+                <div class="panel-item-title">1-on-1 Windows 11 &amp; Office Tutoring</div>
+                <div class="panel-item-desc">Patient, step-by-step lessons in Windows 11, Word, Excel, Publisher &amp; Access.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-panel-foot">
+            <span>Call directly to schedule:</span>
+            <a href="tel:4792445692" class="mono" style="color:#2dd4bf; font-weight:700;">(479) 244-5692</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Core Services Section (4 Balanced Cards in a Clean 2x2 Grid)
+         ====================================================================== -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Core Services</div>
+          <h2 class="section-title">Practical Computer Help &amp; Patient Tutoring</h2>
+          <p class="section-subtitle">
+            Dependable desktop and laptop hardware repairs, printer support, and step-by-step one-on-one software tutoring—just give us a call to get started.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1: Hardware Desktop Repair -->
+          <article class="service-card">
+            <div>
+              <div class="service-card-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2"/>
+                    <rect x="9" y="9" width="6" height="6"/>
+                    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+                  </svg>
+                </div>
+                <span class="service-tag">Desktops &amp; Workstations</span>
+              </div>
+
+              <h3 class="service-title">Hardware Desktop Repair</h3>
+              <p class="service-desc">
+                Convenient, affordable desktop hardware diagnostics, component upgrades, and system recovery to keep your home or office PC running reliably.
+              </p>
+
+              <ul class="service-list">
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Comprehensive hardware diagnostics &amp; troubleshooting</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Hard drive replacement &amp; high-speed SSD upgrades</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Memory (RAM) upgrade &amp; replacement</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span><strong>OS recovery &amp; Password recovery</strong></span>
+                </li>
+              </ul>
+            </div>
+
+            <a href="tel:4792445692" class="card-call-link">
+              <span>Call for Desktop Repair: (479) 244-5692</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Card 2: Laptop Repair -->
+          <article class="service-card featured">
+            <div>
+              <div class="service-card-top">
+                <div class="service-icon teal" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/>
+                  </svg>
+                </div>
+                <span class="service-tag amber">Most Requested</span>
+              </div>
+
+              <h3 class="service-title">Laptop Repair</h3>
+              <p class="service-desc">
+                Same thorough, dependable service as Desktop Repair—with clear step-by-step updates before, during, and after your repair.
+              </p>
+
+              <ul class="service-list">
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Diagnostics</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Hard drive replacement &amp; SSD upgrades</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Memory upgrade/replacement</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span><strong>OS recovery &amp; Password recovery</strong></span>
+                </li>
+              </ul>
+
+              <p class="exclusion-note">
+                <strong>Note:</strong> We focus strictly on internal drive, memory, and OS/password services and do not service laptop screens, batteries, hinges, or internal thermal cleaning.
+              </p>
+            </div>
+
+            <a href="tel:4792445692" class="card-call-link solid">
+              <span>Call for Laptop Repair: (479) 244-5692</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Card 3: Software Tutoring -->
+          <article class="service-card">
+            <div>
+              <div class="service-card-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                  </svg>
+                </div>
+                <span class="service-tag teal">Step-by-Step 1-on-1</span>
+              </div>
+
+              <h3 class="service-title">Software Tutoring</h3>
+              <p class="service-desc">
+                Patient, step-by-step one-on-one desktop &amp; laptop tutoring tailored to your pace—covering Windows 11 and core Microsoft Office applications.
+              </p>
+
+              <div class="software-pills" aria-label="Supported software">
+                <span class="pill primary">Windows 11</span>
+                <span class="pill">MS Word</span>
+                <span class="pill">MS Excel</span>
+                <span class="pill">MS Publisher</span>
+                <span class="pill">MS Access</span>
+              </div>
+
+              <ul class="service-list">
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Windows 11 navigation, file organization, settings &amp; updates</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Practical help with documents, spreadsheets, flyers &amp; databases</span>
+                </li>
+              </ul>
+            </div>
+
+            <a href="tel:4792445692" class="card-call-link">
+              <span>Call to Schedule Tutoring: (479) 244-5692</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Card 4: Printer Support -->
+          <article class="service-card">
+            <div>
+              <div class="service-card-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 6 2 18 2 18 9"/>
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                    <rect x="6" y="14" width="12" height="8"/>
+                  </svg>
+                </div>
+                <span class="service-tag">Home &amp; Office Printers</span>
+              </div>
+
+              <h3 class="service-title">Printer Support</h3>
+              <p class="service-desc">
+                Eliminate printer frustration—we make sure your printer connects properly to your computer and prints reliably every time.
+              </p>
+
+              <ul class="service-list">
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span><strong>Printer Diagnoses:</strong> Pinpoint connection, driver &amp; print-queue issues</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span><strong>New Printer Setup:</strong> USB &amp; wireless Wi-Fi installation and driver configuration</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span><strong>Troubleshooting:</strong> Resolve offline status, stuck jobs &amp; print quality issues</span>
+                </li>
+              </ul>
+            </div>
+
+            <a href="tel:4792445692" class="card-call-link">
+              <span>Call for Printer Help: (479) 244-5692</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PC Matic Security Subscriptions Showcase (#pcmatic)
+         ====================================================================== -->
+    <section id="pcmatic" class="section pcmatic-section">
+      <div class="container">
+        <div class="pcmatic-header">
+          <div class="pcmatic-header-copy">
+            <div class="pcmatic-badges">
+              <span class="badge-usa">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+                <span>100% American-Made Cybersecurity</span>
+              </span>
+              <span class="badge-local">Local Setup &amp; Support in Holiday Island</span>
+            </div>
+
+            <h2 class="pcmatic-title">
+              PC Matic Security Subscriptions — <span>Proactive Protection &amp; Automated Tune-Ups</span>
+            </h2>
+
+            <p class="pcmatic-lead">
+              Unlike traditional antivirus programs that wait until a new threat is discovered, PC Matic uses proactive <strong style="color:#fff;">Default-Deny Allowlist protection</strong> paired with automated PC maintenance—installed, configured, and supported locally by HI Computer Services.
+            </p>
+          </div>
+
+          <div>
+            <a href="tel:4792445692" class="btn btn-emerald">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Call for Subscription Setup: (479) 244-5692</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 6 Included Subscription Features -->
+        <div class="pcmatic-grid">
+          <div class="pcmatic-card">
+            <div class="pcmatic-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="pcmatic-card-title">SuperShield Real-Time Allowlist Protection</h3>
+            <p class="pcmatic-card-desc">
+              Blocks ransomware, zero-day malware, trojans, and unauthorized programs <strong>before they can execute</strong> on your system.
+            </p>
+          </div>
+
+          <div class="pcmatic-card">
+            <div class="pcmatic-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+              </svg>
+            </div>
+            <h3 class="pcmatic-card-title">Automated PC Maintenance &amp; Optimization</h3>
+            <p class="pcmatic-card-desc">
+              Cleans accumulated junk files, removes sluggish startup clutter, optimizes system settings, and keeps your PC running fast and smoothly.
+            </p>
+          </div>
+
+          <div class="pcmatic-card">
+            <div class="pcmatic-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="23 4 23 10 17 10"/>
+                <polyline points="1 20 1 14 7 14"/>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+              </svg>
+            </div>
+            <h3 class="pcmatic-card-title">Automatic Driver &amp; Software Patching</h3>
+            <p class="pcmatic-card-desc">
+              Automatically updates Windows drivers and third-party applications to patch known security vulnerabilities without manual effort.
+            </p>
+          </div>
+
+          <div class="pcmatic-card">
+            <div class="pcmatic-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+                <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+                <line x1="1" y1="1" x2="23" y2="23"/>
+              </svg>
+            </div>
+            <h3 class="pcmatic-card-title">Dark Web Monitoring &amp; Personal Data Exposure Reports</h3>
+            <p class="pcmatic-card-desc">
+              Scans dark web breach databases and alerts you if personal details—such as email credentials or account numbers—appear exposed.
+            </p>
+          </div>
+
+          <div class="pcmatic-card">
+            <div class="pcmatic-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/>
+              </svg>
+            </div>
+            <h3 class="pcmatic-card-title">Malicious Ad &amp; Fake Virus Scam Blocker</h3>
+            <p class="pcmatic-card-desc">
+              Blocks dangerous malvertising and deceptive fake "virus warning" pop-ups before they can trick you or hijack your web browser.
+            </p>
+          </div>
+
+          <div class="pcmatic-card">
+            <div class="pcmatic-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <path d="M8 21h8M12 17v4"/>
+              </svg>
+            </div>
+            <h3 class="pcmatic-card-title">Multi-Device Coverage &amp; Optional Upgrades</h3>
+            <p class="pcmatic-card-desc">
+              Covers Windows, Mac, iOS, and Android devices—with optional add-ons including <strong>Unlimited Encrypted VPN</strong>, <strong>25 GB Secure Cloud Backup</strong>, Secure Firewall, File Shredder, and Family Identity Protection.
+            </p>
+          </div>
+        </div>
+
+        <!-- Local Setup & Configuration Banner -->
+        <div class="pcmatic-setup-banner">
+          <div class="setup-banner-left">
+            <div class="setup-banner-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="setup-banner-kicker mono">Done-For-You Local Onboarding</div>
+              <h3 class="setup-banner-title">Local Installation &amp; Setup by HI Computer Services</h3>
+              <p class="setup-banner-text">
+                Skip the hassle of downloads, license keys, or security settings. We install, configure, and optimize PC Matic right here in Holiday Island—and show you how everything works.
+              </p>
+            </div>
+          </div>
+
+          <div class="setup-banner-cta">
+            <a href="tel:4792445692" class="btn btn-emerald">
+              <span>Call to Set Up PC Matic</span>
+            </a>
+            <span class="setup-phone-note mono">(479) 244-5692</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Identity Protection Showcase (#identity — IDShield + Included Trend Micro)
+         ====================================================================== -->
+    <section id="identity" class="section identity-section">
+      <div class="container">
+        <div class="identity-header">
+          <div class="identity-header-copy">
+            <div class="identity-badges">
+              <span class="badge-idshield">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <circle cx="9" cy="10" r="2"/>
+                  <path d="M15 8h2M15 12h2M7 16h10"/>
+                </svg>
+                <span>IDShield Identity Protection</span>
+              </span>
+              <span class="badge-trend-included">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+                <span>Includes Trend Micro Maximum Security</span>
+              </span>
+              <span class="badge-associate">LegalShield Associate Forrest Walker</span>
+            </div>
+
+            <h2 class="identity-title">
+              Complete Identity Theft Protection — <span>Now Including Trend Micro Maximum Security</span>
+            </h2>
+
+            <p class="identity-lead">
+              Through <strong style="color:#0f203a;">IDShield (by LegalShield)</strong>, you get 24/7 credit and dark web monitoring, full-service identity restoration by <strong style="color:#0f203a;">Licensed Private Investigators</strong>, <em>and</em> full <strong style="color:#b91c1c;">Trend Micro Maximum Security</strong> (including Password Manager, Personal VPN, and Pay Guard safe banking) included with your membership.
+            </p>
+          </div>
+
+          <div>
+            <a href="https://forrestwalker.legalshieldassociate.com/identity" target="_blank" rel="noopener noreferrer" class="btn btn-blue">
+              <span>Explore Identity Protection Plans</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- 6 Core IDShield Identity Monitoring & Restoration Features -->
+        <div class="identity-grid">
+          <div class="identity-card">
+            <div class="identity-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2"/>
+                <line x1="2" y1="10" x2="22" y2="10"/>
+              </svg>
+            </div>
+            <h3 class="identity-card-title">Credit &amp; Financial Account Monitoring</h3>
+            <p class="identity-card-desc">
+              Continuous monitoring across major credit bureaus, bank accounts, credit cards, and financial activity to flag unauthorized inquiries, new accounts, or suspicious changes early.
+            </p>
+          </div>
+
+          <div class="identity-card">
+            <div class="identity-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+            </div>
+            <h3 class="identity-card-title">Dark Web &amp; Personal Data Monitoring</h3>
+            <p class="identity-card-desc">
+              Scans the dark web, data breaches, and public records 24/7 for your <strong>Social Security number, driver's license, passport, medical ID, email, and phone numbers</strong>.
+            </p>
+          </div>
+
+          <div class="identity-card">
+            <div class="identity-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+                <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+                <line x1="1" y1="1" x2="23" y2="23"/>
+              </svg>
+            </div>
+            <h3 class="identity-card-title">Privacy &amp; Reputation Management</h3>
+            <p class="identity-card-desc">
+              Includes social media account monitoring for privacy risks, assistance removing personal data from online data brokers, and neighborhood sex offender search alerts.
+            </p>
+          </div>
+
+          <div class="identity-card">
+            <div class="identity-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="identity-card-title">Full-Service Identity Restoration</h3>
+            <p class="identity-card-desc">
+              If your identity is compromised, dedicated <strong>Licensed Private Investigators</strong> step in and do the work for you to restore your identity to pre-theft status—backed by an identity fraud protection plan.
+            </p>
+          </div>
+
+          <div class="identity-card">
+            <div class="identity-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                <line x1="12" y1="18" x2="12.01" y2="18"/>
+              </svg>
+            </div>
+            <h3 class="identity-card-title">24/7 Mobile App &amp; Real-Time Alerts</h3>
+            <p class="identity-card-desc">
+              Receive instant fraud and credit alerts right on your phone, track your credit score monthly, and connect directly with your identity specialist team anytime.
+            </p>
+          </div>
+
+          <div class="identity-card">
+            <div class="identity-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="identity-card-title">Individual &amp; Family Plan Options</h3>
+            <p class="identity-card-desc">
+              Choose coverage tailored for an individual or protect your entire household—including dependent monitoring for children under one unified plan.
+            </p>
+          </div>
+        </div>
+
+        <!-- Included With IDShield: Trend Micro Maximum Security Suite -->
+        <div class="included-trend-box">
+          <div class="included-trend-head">
+            <span class="included-trend-tag">Included With Your IDShield Membership</span>
+            <h3 class="included-trend-title">
+              Trend Micro Maximum Security — <span>Password Manager, Personal VPN &amp; Device Protection Included</span>
+            </h3>
+            <p class="included-trend-sub">
+              Every IDShield plan includes <strong>Trend Micro Maximum Security</strong> at no extra subscription cost—giving you a complete digital security suite across your computers, phones, and tablets to stop identity thieves before they ever reach your personal data.
+            </p>
+          </div>
+
+          <div class="included-trend-grid">
+            <div class="trend-subcard featured-benefit">
+              <div class="trend-subcard-top">
+                <div class="trend-subcard-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/>
+                  </svg>
+                </div>
+                <span class="trend-subcard-pill">Included in IDShield</span>
+              </div>
+              <h4 class="trend-subcard-title">Password Manager &amp; Keystroke Encryption</h4>
+              <p class="trend-subcard-desc">
+                Stores unlimited passwords in an encrypted vault with <strong>Password Doctor</strong> strength checks, auto-fill across browsers and phones, and <strong>keystroke encryption</strong> that blocks keyloggers when you log in.
+              </p>
+            </div>
+
+            <div class="trend-subcard featured-benefit">
+              <div class="trend-subcard-top">
+                <div class="trend-subcard-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+                    <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+                    <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+                    <line x1="12" y1="20" x2="12.01" y2="20"/>
+                  </svg>
+                </div>
+                <span class="trend-subcard-pill">Included in IDShield</span>
+              </div>
+              <h4 class="trend-subcard-title">Secure Personal VPN (Wi-Fi Protection)</h4>
+              <p class="trend-subcard-desc">
+                Encrypts your internet traffic on public coffee-shop, hotel, and shared Wi-Fi hotspots—shielding your banking sessions, emails, and browsing activity from hackers and snooping.
+              </p>
+            </div>
+
+            <div class="trend-subcard">
+              <div class="trend-subcard-top">
+                <div class="trend-subcard-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="5" width="20" height="14" rx="2"/>
+                    <line x1="2" y1="10" x2="22" y2="10"/>
+                  </svg>
+                </div>
+                <span class="trend-subcard-pill">Safe Banking</span>
+              </div>
+              <h4 class="trend-subcard-title">Pay Guard Safe Banking Browser</h4>
+              <p class="trend-subcard-desc">
+                Opens an isolated, hardened browser window whenever you access online banking, brokerage accounts, or shopping checkouts to block fake banking sites and browser hijackers.
+              </p>
+            </div>
+
+            <div class="trend-subcard">
+              <div class="trend-subcard-top">
+                <div class="trend-subcard-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                    <line x1="12" y1="9" x2="12" y2="13"/>
+                    <line x1="12" y1="17" x2="12.01" y2="17"/>
+                  </svg>
+                </div>
+                <span class="trend-subcard-pill">AI Scam Defense</span>
+              </div>
+              <h4 class="trend-subcard-title">AI-Powered Scam &amp; Phishing Defense</h4>
+              <p class="trend-subcard-desc">
+                Blocks fraudulent phishing emails, spoofed login links, and deceptive fake tech-support pop-ups in real time before they can steal your credentials.
+              </p>
+            </div>
+
+            <div class="trend-subcard">
+              <div class="trend-subcard-top">
+                <div class="trend-subcard-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                    <path d="M12 11v6M9 14h6"/>
+                  </svg>
+                </div>
+                <span class="trend-subcard-pill">Ransomware Shield</span>
+              </div>
+              <h4 class="trend-subcard-title">Folder Shield Ransomware Protection</h4>
+              <p class="trend-subcard-desc">
+                Locks down your personal documents, family photos, and cloud-synced folders (<strong>OneDrive, Google Drive, Dropbox</strong>) against unauthorized ransomware encryption.
+              </p>
+            </div>
+
+            <div class="trend-subcard">
+              <div class="trend-subcard-top">
+                <div class="trend-subcard-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="20" height="14" rx="2"/>
+                    <path d="M8 21h8M12 17v4"/>
+                  </svg>
+                </div>
+                <span class="trend-subcard-pill">Local Setup Help</span>
+              </div>
+              <h4 class="trend-subcard-title">Multi-Device Coverage &amp; Local Setup</h4>
+              <p class="trend-subcard-desc">
+                Covers Windows, Mac, iOS, and Android devices—and <strong>HI Computer Services</strong> can help install and set up your Trend Micro Password Manager, VPN, and Pay Guard locally.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Action Callout Banner -->
+        <div class="identity-cta-banner">
+          <div class="identity-banner-left">
+            <div class="identity-banner-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <div>
+              <div class="identity-banner-kicker mono">Official IDShield Portal &amp; Local Setup Assistance</div>
+              <h3 class="identity-banner-title">Compare IDShield Plans &amp; Unlock Included Trend Micro Security</h3>
+              <p class="identity-banner-text">
+                View exact Individual and Family plan tiers and pricing directly on our IDShield portal. Once enrolled, call HI Computer Services if you want hands-on help installing your included Trend Micro Maximum Security, Password Manager, and VPN!
+              </p>
+            </div>
+          </div>
+
+          <div class="identity-banner-actions">
+            <a href="https://forrestwalker.legalshieldassociate.com/identity" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <span>Explore Identity Protection Plans</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </a>
+            <span class="identity-call-sub">Need setup help? Call <a href="tel:4792445692" class="mono">(479) 244-5692</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Our Story Section (#story)
+         ====================================================================== -->
+    <section id="story" class="section story-section">
+      <div class="container story-grid">
+        <div>
+          <div class="eyebrow">Our Story &bull; Since 2015</div>
+          <h2 class="story-title">
+            Trusted Local Repair, Security &amp; Patient Tutoring in Holiday Island, NW Arkansas &amp; SW Missouri Since 2015.
+          </h2>
+          <p class="story-paragraph">
+            Since <strong>2015</strong>, HI Computer Services has been a dependable, affordable computer repair, cybersecurity, and tutoring resource for neighbors throughout Holiday Island, Northwest Arkansas, and Southwest Missouri.
+          </p>
+          <p class="story-paragraph">
+            We believe getting your desktop or laptop repaired, setting up a printer, protecting your devices with PC Matic or Trend Micro, safeguarding your identity, or learning Windows 11 and Microsoft Office should never feel rushed or confusing. We explain every step in plain English and treat your equipment with honest care.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-badge mono">2015</div>
+            <h3 class="pillar-title">Regional &amp; Local Roots</h3>
+            <p class="pillar-desc">
+              Over a decade of trusted, neighbor-to-neighbor service across Holiday Island, NW Arkansas &amp; SW Missouri.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-badge amber" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23"/>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Honest, Affordable Pricing</h3>
+            <p class="pillar-desc">
+              Practical solutions focused on what you actually need—without unnecessary upsells or jargon.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Clear Communication</h3>
+            <p class="pillar-desc">
+              Straightforward updates before, during, and after every repair so you always know where things stand.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-badge amber" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">We Make It Right</h3>
+            <p class="pillar-desc">
+              Your peace of mind matters—if anything isn't right after a service, let us know and we will make it right.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Contact / Call-Only Section (#contact — Zero Fillable Forms)
+         ====================================================================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Book / Get In Touch</div>
+          <h2 class="section-title">Call Directly to Schedule Service or Tutoring</h2>
+          <p class="section-subtitle">
+            We handle all appointments and inquiries by phone so you get fast, personal answers right away—no online forms or waiting in ticket queues.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-grid">
+            <div>
+              <div class="contact-kicker">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Phone-Only Scheduling &amp; Support</span>
+              </div>
+
+              <h3 class="contact-heading">How to Get Started in 3 Simple Steps</h3>
+              <p class="contact-text">
+                Whether you need desktop or laptop diagnostics, OS or password recovery, printer setup, a PC Matic or Trend Micro security subscription, or one-on-one Windows 11 &amp; Office tutoring:
+              </p>
+
+              <div class="call-steps">
+                <div class="call-step">
+                  <span class="step-num">1</span>
+                  <span><strong>Call (479) 244-5692</strong> and tell us briefly what computer, printer, security, or software help you need.</span>
+                </div>
+                <div class="call-step">
+                  <span class="step-num">2</span>
+                  <span><strong>Get clear guidance</strong> on options, pricing, and a convenient drop-off or tutoring time.</span>
+                </div>
+                <div class="call-step">
+                  <span class="step-num">3</span>
+                  <span><strong>Relax while we handle it</strong> with clear updates before, during, and after your service.</span>
+                </div>
+              </div>
+
+              <a href="tel:4792445692" class="big-call-btn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Call (479) 244-5692</span>
+              </a>
+            </div>
+
+            <!-- Shop Details Card -->
+            <div class="contact-details-box">
+              <div class="detail-row">
+                <div class="detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="detail-label">Phone (Call for All Bookings)</div>
+                  <div class="detail-value">
+                    <a href="tel:4792445692" class="detail-link mono" style="font-size:1.15rem;">(479) 244-5692</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="detail-row">
+                <div class="detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="detail-label">Service Area</div>
+                  <div class="detail-value">
+                    Holiday Island, Arkansas &bull; Serving NW Arkansas &amp; SW Missouri
+                  </div>
+                </div>
+              </div>
+
+              <div class="detail-row">
+                <div class="detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="detail-label">Email</div>
+                  <div class="detail-value">
+                    <a href="mailto:info@hicomphelp.com" class="detail-link">info@hicomphelp.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       High-Contrast Footer
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">HI Computer Services <span>(HI Computer Help)</span></div>
+        <div class="footer-meta">
+          Holiday Island, Arkansas &bull; Serving NW Arkansas &amp; SW Missouri &bull;
+          <a href="tel:4792445692" class="mono">(479) 244-5692</a> &bull;
+          <a href="mailto:info@hicomphelp.com">info@hicomphelp.com</a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#services">Services</a>
+        <a href="#pcmatic" class="pcmatic-footer-link">PC Matic</a>
+        <a href="#identity">Identity Protection</a>
+        <a href="#story">Our Story</a>
+        <a href="#contact">Contact</a>
+        <span class="footer-copyright">&copy; <span id="year">2026</span> HI Computer Services</span>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var yearEl = document.getElementById('year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      var toggleBtn = document.getElementById('mobile-toggle');
+      var drawer = document.getElementById('mobile-drawer');
+      var iconOpen = document.getElementById('icon-open');
+      var iconClose = document.getElementById('icon-close');
+
+      function setDrawer(open) {
+        if (!drawer || !toggleBtn) return;
+        if (open) {
+          drawer.classList.add('is-open');
+          toggleBtn.setAttribute('aria-expanded', 'true');
+          if (iconOpen) iconOpen.style.display = 'none';
+          if (iconClose) iconClose.style.display = 'block';
+        } else {
+          drawer.classList.remove('is-open');
+          toggleBtn.setAttribute('aria-expanded', 'false');
+          if (iconOpen) iconOpen.style.display = 'block';
+          if (iconClose) iconClose.style.display = 'none';
+        }
+      }
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', function () {
+          var isOpen = drawer && drawer.classList.contains('is-open');
+          setDrawer(!isOpen);
+        });
+      }
+
+      if (drawer) {
+        var links = drawer.querySelectorAll('a');
+        for (var i = 0; i < links.length; i++) {
+          links[i].addEventListener('click', function () {
+            setDrawer(false);
+          });
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
